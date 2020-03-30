@@ -1,13 +1,13 @@
-[Webtech](https://github.com/greyhatlinux/webtech/wiki#webtech)
+[Webtech](https://github.com/kaiiyer/webtech/wiki#webtech)
 
-[Technical Insights](https://github.com/greyhatlinux/webtech/wiki#tech)
+[Technical Insights](https://github.com/kaiiyer/webtech/wiki#tech)
 
-[Installation](https://github.com/greyhatlinux/webtech/wiki#install)
+[Installation](https://github.com/kaiiyer/webtech/wiki#install)
 
-[Usage](https://github.com/greyhatlinux/webtech/wiki#usage)
+[Usage](https://github.com/kaiiyer/webtech/wiki#usage)
 
-[Help](https://github.com/greyhatlinux/webtech/wiki#help)
+[Help](https://github.com/kaiiyer/webtech/wiki#help)
 
-[Burp Integration](https://github.com/greyhatlinux/webtech/wiki#burp)
+[Burp Integration](https://github.com/kaiiyer/webtech/wiki#burp)
 
-[Inpiration](https://github.com/greyhatlinux/webtech/wiki#inspiration)
+[Inpiration](https://github.com/kaiiyer/webtech/wiki#inspiration)
